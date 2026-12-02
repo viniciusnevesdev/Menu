@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-01T11:47:43.676Z",
+  "generatedAt": "2026-12-02T10:50:24.854Z",
   "apps": [
     {
       "name": "Bibliopromptos",
@@ -297,6 +297,15 @@
       "source": "github"
     },
     {
+      "name": "EmojiRank",
+      "repo": "EmojiRank",
+      "manifest": "docs/manifest.webmanifest",
+      "url": "https://viniciusnevesdev.github.io/EmojiRank/docs/",
+      "icon": "",
+      "iconCandidates": [],
+      "source": "github"
+    },
+    {
       "name": "UI Builder",
       "repo": "Html-e-css-creator",
       "manifest": "manifest.webmanifest",
@@ -443,6 +452,11 @@
     {
       "name": "ecossistema-copiloto",
       "url": "https://github.com/viniciusnevesdev/ecossistema-copiloto",
+      "hasPages": true
+    },
+    {
+      "name": "EmojiRank",
+      "url": "https://github.com/viniciusnevesdev/EmojiRank",
       "hasPages": true
     },
     {
