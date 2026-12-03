@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-02T10:50:24.854Z",
+  "generatedAt": "2026-12-03T13:22:47.619Z",
   "apps": [
     {
       "name": "Bibliopromptos",
@@ -342,6 +342,18 @@
       "source": "github"
     },
     {
+      "name": "Quase Sentido",
+      "repo": "quase-sentido",
+      "manifest": "manifest.webmanifest",
+      "url": "https://viniciusnevesdev.github.io/quase-sentido/",
+      "icon": "https://viniciusnevesdev.github.io/quase-sentido/icon-512.png",
+      "iconCandidates": [
+        "https://viniciusnevesdev.github.io/quase-sentido/icon-512.png",
+        "https://viniciusnevesdev.github.io/quase-sentido/icon-192.png"
+      ],
+      "source": "github"
+    },
+    {
       "name": "Registro Beta",
       "repo": "Registro-mental",
       "manifest": "beta/manifest.webmanifest",
@@ -477,6 +489,11 @@
     {
       "name": "projoteca-visualizador",
       "url": "https://github.com/viniciusnevesdev/projoteca-visualizador",
+      "hasPages": true
+    },
+    {
+      "name": "quase-sentido",
+      "url": "https://github.com/viniciusnevesdev/quase-sentido",
       "hasPages": true
     },
     {
