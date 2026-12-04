@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-03T13:22:47.619Z",
+  "generatedAt": "2026-12-04T08:36:04.083Z",
   "apps": [
     {
       "name": "Bibliopromptos",
@@ -285,18 +285,6 @@
       "source": "github"
     },
     {
-      "name": "Copiloto",
-      "repo": "ecossistema-copiloto",
-      "manifest": "manifest.webmanifest",
-      "url": "https://viniciusnevesdev.github.io/ecossistema-copiloto/",
-      "icon": "https://viniciusnevesdev.github.io/ecossistema-copiloto/icons/icon-512.png",
-      "iconCandidates": [
-        "https://viniciusnevesdev.github.io/ecossistema-copiloto/icons/icon-512.png",
-        "https://viniciusnevesdev.github.io/ecossistema-copiloto/icons/icon-192.png"
-      ],
-      "source": "github"
-    },
-    {
       "name": "EmojiRank",
       "repo": "EmojiRank",
       "manifest": "docs/manifest.webmanifest",
@@ -459,11 +447,6 @@
     {
       "name": "cronometro-oficial",
       "url": "https://github.com/viniciusnevesdev/cronometro-oficial",
-      "hasPages": true
-    },
-    {
-      "name": "ecossistema-copiloto",
-      "url": "https://github.com/viniciusnevesdev/ecossistema-copiloto",
       "hasPages": true
     },
     {
