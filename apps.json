@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T17:38:16.424Z",
+  "generatedAt": "2026-12-14T07:51:32.352Z",
   "apps": [
     {
       "name": "Bibliopromptos",
@@ -453,6 +453,11 @@
       "name": "EmojiRank",
       "url": "https://github.com/viniciusnevesdev/EmojiRank",
       "hasPages": true
+    },
+    {
+      "name": "frioframe",
+      "url": "https://github.com/viniciusnevesdev/frioframe",
+      "hasPages": false
     },
     {
       "name": "Html-e-css-creator",
